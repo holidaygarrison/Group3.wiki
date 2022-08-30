@@ -6,6 +6,8 @@ Discussed what languages and framework will be used
 * JavaScript
 * Bootstrap
 
+Decided to use JavaScript over PHP to avoid having to set up server.
+
 Divided SRS sections among members
 Introduction – Tina,
 Overall Description – Holiday,
@@ -17,5 +19,5 @@ Created issues for each task we need to complete.
 
 Created user stories.
 
-Created README file.
+Progress made on README file.
 
