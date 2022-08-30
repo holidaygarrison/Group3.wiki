@@ -13,5 +13,9 @@ System Features – Maggie
 Other Nonfunctional Requirements – Ashlyn
 Other Requirements - Holiday
 
-Created a Sprint 1 task checklist on Google Docs to keep track of progress
+Created issues for each task we need to complete.
+
+Created user stories.
+
+Created README file.
 
