@@ -7,10 +7,10 @@ Discussed what languages and framework will be used
 * Bootstrap
 
 Divided SRS sections among members
-Introduction – Tina
-Overall Description – Holiday
-System Features – Maggie
-Other Nonfunctional Requirements – Ashlyn
+Introduction – Tina,
+Overall Description – Holiday,
+System Features – Maggie,
+Other Nonfunctional Requirements – Ashlyn,
 Other Requirements - Holiday
 
 Created issues for each task we need to complete.
