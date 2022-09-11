@@ -154,4 +154,4 @@ As a user, I want to be able to like, comment, and share my friend's posts.
 
 **Acceptance Test for Sharing**:
 1. Click on the Share button on a post.
-2. Once the button is pressed, the post will the added to the user's profile and feed
+2. Once the button is pressed, the post will the added to the user's profile and feed.
