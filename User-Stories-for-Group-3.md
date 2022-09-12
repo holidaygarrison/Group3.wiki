@@ -89,7 +89,7 @@ As a user, I want to be able to send/accept friend requests from other user acco
 # **User Story 4**: Compose/Edit/Post Status On Timeline
 * As a user, I want to be able to compose, edit, and post status to my timeline.
 
-**Priority**: Medium
+**Priority**: High
 
 **Risk**: 
 
