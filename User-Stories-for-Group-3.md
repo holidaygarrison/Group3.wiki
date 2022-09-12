@@ -3,7 +3,7 @@ As a user, I want to be able to register an account to login to Memehub.
 
 **Priority**: High
 
-**Risk**: High
+**Risk**: 
 
 **Core Feature**
 
@@ -35,7 +35,7 @@ As a user, I want to be able to login/logout to Memehub once I have created an a
 
 **Priority**: High
 
-**Risk**: Medium
+**Risk**: 
 
 **Core Feature**
 
@@ -124,7 +124,7 @@ As a user, I want to be able to send/accept friend requests from other user acco
 # **User Story 5**: Like/Comment/Share Status Of Friends
 As a user, I want to be able to like, comment, and share my friend's posts.
 
-**Priority**: 
+**Priority**: Medium
 
 **Risk**: 
 
