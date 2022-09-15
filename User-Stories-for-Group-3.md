@@ -95,7 +95,7 @@ As a user, I want to be able to send/accept friend requests from other user acco
 
 **Core Feature**
 
-**Story Points**: 4
+**Story Points**: 3
 
 **Sub Stories**:
 * As a user, I want to be able to create a post on my timeline, so that I can share posts with my friends.
