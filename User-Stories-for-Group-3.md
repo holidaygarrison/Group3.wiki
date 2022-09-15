@@ -14,14 +14,14 @@ As a user, I want to be able to register an account to login to Memehub.
 * As a user, I want my password to be at least 10 characters long with a mixture of letters and numbers and a special character, so that I can have a strong password for my account.
 
 **Task Breakdown**:
-* We must create a database to store user's information.
+* We must create a database to store users' information.
 * We must create a registration page that includes text boxes for name, email, username, and password.
      * Email account must be valid.
      * Usernames must be unique.
-     * Passwords must be 10 characters long, must include letters, numbers, and at least one special character.
+     * Passwords must be 10 characters long and must include letters, numbers, and at least one special character.
 * Registration page must have a signup button for the user to click, when pressed the information provided will be checked to ensure it meets the requirements.
-     * If information is correct, the user will be brought to Memehub's homepage.
-     * If information is incorrect, the user will be brought back to the registration form and the incorrect information will be highlighted.
+     * If the information is correct, the user will be brought to Memehub's homepage.
+     * If the information is incorrect, the user will be brought back to the registration form and the incorrect information will be highlighted.
 * When all the registration information is correct, the user's information will be added to the database.
  
 **Acceptance Test**:
@@ -49,16 +49,16 @@ As a user, I want to be able to login/logout to Memehub once I have created an a
 * We must create a login page that includes text boxes for the username and password.
      * Login page must have a login button for the user to click, when pressed the information provided will be checked to ensure that the information provided is linked to an existing account.
      * If the username and password combination is correct, the user will be brought to their feed.
-     * If the username and password combination is incorrect, the user will be brought back to the login page where an error stating the username doesn't exit or incorrect password will appear.
-* We must include a logout button for the user to click that will logout the user's account on their device.
+     * If the username and password combination is incorrect, the user will be brought back to the login page where an error stating the username doesn't exist or an incorrect password was entered.
+* We must include a logout button for the user to click that will logout of the user's account on their device.
  
 **Acceptance Test For Login**:
 1. Click on the Login to Account button.
 2. Fill out the username and password fields.
-3. Once a user's correct login information has been entered, click they login button to be brought to the user's feed.
+3. Once a user's correct login information has been entered, click the login button to be brought to the user's feed.
 
 **Acceptance Test For Logout**:
-1. Click on the Logout button to be brought to Memehub's homepages.
+1. Click on the Logout button to be brought to Memehub's home page.
 
 # **User Story 3**: Send/Accept Friend Request
 As a user, I want to be able to send/accept friend requests from other user accounts.
@@ -72,13 +72,13 @@ As a user, I want to be able to send/accept friend requests from other user acco
 **Story Points**:
 
 **Sub Stories**:
-* As a user, I want to send and accept friend requests, so that I can see what my friend's post in my feed.
+* As a user, I want to send and accept friend requests, so that I can see what my friends post in my feed.
 
 **Task Breakdown**:
 * We must create an Add Friend button that is displayed on the user's profile page.
 * When the Add Friend button is pressed, a friend request is sent to that user's account to accept or reject.
-     * If the friend request is accepted, the users will be able to like, comment, and share the other's post.
-     * If the friend request is rejected, the users post will not show up in their feed.
+     * If the friend request is accepted, the users will be able to like, comment, and share the other's posts.
+     * If the friend request is rejected, the user's post will not show up in their feed.
 
  
 **Acceptance Test**:
@@ -98,14 +98,14 @@ As a user, I want to be able to send/accept friend requests from other user acco
 **Story Points**:
 
 **Sub Stories**:
-* As a user, I want to be able to create a post to my timeline, so that I can share post with my friends.
-* As a user, I want to be able to edit previous post, so that I can change/update the post.
+* As a user, I want to be able to create a post on my timeline, so that I can share posts with my friends.
+* As a user, I want to be able to edit previous posts, so that I can change/update the post.
 
 **Task Breakdown**:
 * We must create a Compose button that is displayed on the user's feed.
 * When the Compose button is pressed, it opens a text box where the user can enter text and links.
      * Once the post is created, the Post button must be pressed which will add it to my feed for friends to see.
-* Previous post must have an Edit button.
+* Previous posts must have an Edit button.
 * When the Edit button is pressed, it opens a text box where the previous post is shown and allows the user to edit its contents.
      * Once the post is edited, the Post button must be pressed which will add the edit version back to the user's feed.
 
@@ -140,7 +140,7 @@ As a user, I want to be able to like, comment, and share my friend's posts.
 * Every post must have Like, Comment, and Share buttons.
      * When the like button is pressed, it adds to a counter for totaling likes for the post.
      * When the comment button is pressed, a text box will be opened for the user to compose a comment.
-          * Once the comment is completed, the Post button must be pressed to add that comment to post.
+          * Once the comment is completed, the Post button must be pressed to add that comment to the post.
      * When the share button is pressed, the post will be added to the user's profile and feed.
  
 **Acceptance Test for Like**:
