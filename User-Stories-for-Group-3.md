@@ -3,11 +3,11 @@ As a user, I want to be able to register an account to login to Memehub.
 
 **Priority**: High
 
-**Risk**: 
+**Risk**: High
 
 **Core Feature**
 
-**Story Points**:
+**Story Points**: 5
 
 **Sub Stories**:
 * As a user, I want to provide my name and email address, so that I can create an account on Memehub.
@@ -35,11 +35,11 @@ As a user, I want to be able to login/logout to Memehub once I have created an a
 
 **Priority**: High
 
-**Risk**: 
+**Risk**: Medium
 
 **Core Feature**
 
-**Story Points**:
+**Story Points**: 4
 
 **Sub Stories**:
 * As a user, I want to provide my username and password, so that I can login to my Memehub account.
@@ -65,11 +65,11 @@ As a user, I want to be able to send/accept friend requests from other user acco
 
 **Priority**: Medium
 
-**Risk**: 
+**Risk**: Medium
 
 **Core Feature**
 
-**Story Points**:
+**Story Points**: 4
 
 **Sub Stories**:
 * As a user, I want to send and accept friend requests, so that I can see what my friends post in my feed.
@@ -91,11 +91,11 @@ As a user, I want to be able to send/accept friend requests from other user acco
 
 **Priority**: High
 
-**Risk**: 
+**Risk**: Medium
 
 **Core Feature**
 
-**Story Points**:
+**Story Points**: 4
 
 **Sub Stories**:
 * As a user, I want to be able to create a post on my timeline, so that I can share posts with my friends.
@@ -126,11 +126,11 @@ As a user, I want to be able to like, comment, and share my friend's posts.
 
 **Priority**: Medium
 
-**Risk**: 
+**Risk**: Medium
 
 **Core Feature**
 
-**Story Points**:
+**Story Points**: 4
 
 **Sub Stories**:
 * As a user, I want to be able to like and comment on a friend's post, so that I can interact with them.
