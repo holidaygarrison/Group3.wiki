@@ -38,4 +38,10 @@ ________________________________________________________________________________
 
 Third meeting: 9/15/2022 @ ~3:30 pm
 
-SRS document completed, reviewed, and .
+SRS document completed, reviewed, and uploaded to GitHub.
+
+We then went through and all submitted our own pull request and looked at the review system.
+
+We then completed all of the other issues for Sprint 1.
+
+Therefore, we completed Sprint 1.
