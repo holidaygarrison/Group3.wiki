@@ -39,7 +39,7 @@ As a user, I want to be able to login/logout to Memehub once I have created an a
 
 **Core Feature**
 
-**Story Points**: 4
+**Story Points**: 3
 
 **Sub Stories**:
 * As a user, I want to provide my username and password, so that I can login to my Memehub account.
