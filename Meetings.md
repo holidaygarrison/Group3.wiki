@@ -21,7 +21,6 @@ Created user stories.
 
 Progress made on README file.
 
-
 ________________________________________________________________________________________________________
 
 Second meeting: 9/9/2022 @ ~5:15 pm
@@ -34,3 +33,9 @@ Current focus on finishing the SRS document.
 Meanwhile, we need to familiarize ourselves with JavaScript, PHP, and Bootstrap 5 for Sprint 2.
 
 Will upload SRS document when it is done and practice commits/pull-requests then.
+
+________________________________________________________________________________________________________
+
+Third meeting: 9/15/2022 @ ~3:30 pm
+
+SRS document completed, reviewed, and .
