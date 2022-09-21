@@ -1,4 +1,4 @@
-First meeting: 8/30/2022 @ ~5:00 pm
+First meeting: 8/30/2022 @ ~5:00 pm - Sprint 1
 
 Discussed what languages and framework will be used
 * PHP
@@ -23,7 +23,7 @@ Progress made on README file.
 
 ________________________________________________________________________________________________________
 
-Second meeting: 9/9/2022 @ ~5:15 pm
+Second meeting: 9/9/2022 @ ~5:15 pm - Sprint 1
 
 README posted.
 
@@ -36,7 +36,7 @@ Will upload SRS document when it is done and practice commits/pull-requests then
 
 ________________________________________________________________________________________________________
 
-Third meeting: 9/15/2022 @ ~3:30 pm
+Third meeting: 9/15/2022 @ ~3:30 pm - Sprint 1
 
 SRS document completed, reviewed, and uploaded to GitHub.
 
@@ -48,4 +48,6 @@ Therefore, we completed Sprint 1.
 
 ________________________________________________________________________________________________________
 
-Fourth meeting: 9/21/2022 @ ~5:00 pm
+Fourth meeting: 9/21/2022 @ ~5:00 pm - Sprint 2
+
+Created issues needed for Sprint 2 based off of the document provided by the instructor.
