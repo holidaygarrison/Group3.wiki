@@ -51,3 +51,14 @@ ________________________________________________________________________________
 Fourth meeting: 9/21/2022 @ ~5:00 pm - Sprint 2
 
 Created issues needed for Sprint 2 based off of the document provided by the instructor.
+
+Diagram Planning - Identifying Classes:
+
+1. Account-Holding-User
+
+2. Admin
+
+3. Guest
+
+4. Post
+
