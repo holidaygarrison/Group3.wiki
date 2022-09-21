@@ -45,3 +45,7 @@ We then went through and all submitted our own pull request and looked at the re
 We then completed all of the other issues for Sprint 1.
 
 Therefore, we completed Sprint 1.
+
+________________________________________________________________________________________________________
+
+Fourth meeting: 9/21/2022 @ ~5:00 pm
