@@ -60,4 +60,4 @@ Diagram Planning - Identifying Classes:
 
 Edited the SRS document to reflect changes in design.
 
-Assigned design rules to members.
+Assigned design tasks.
