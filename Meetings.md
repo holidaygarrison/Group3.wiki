@@ -60,4 +60,4 @@ Diagram Planning - Identifying Classes:
 
 Edited the SRS document to reflect changes in design.
 
-Assigned design tasks.
+Assigned design tasks - before next meeting we will each work on rough sketches for website design.
