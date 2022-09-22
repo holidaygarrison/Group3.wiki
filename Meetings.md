@@ -54,11 +54,10 @@ Created issues needed for Sprint 2 based off of the document provided by the ins
 
 Diagram Planning - Identifying Classes:
 
-1. Account-Holding-User
+1. User
+2. Friend Request
+3. Post
 
-2. Admin
+Edited the SRS document to reflect changes in design.
 
-3. Guest
-
-4. Post
-
+Assigned design rules to members.
