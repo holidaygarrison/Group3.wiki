@@ -68,3 +68,8 @@ ________________________________________________________________________________
 
 After class, discussed the open issues for Sprint 2 and closed the ones we had already accomplished.
 
+Completed the register an account sequence diagram together and assigned the following:
+- User story 2: Ashlyn
+- User story 3: Maggie
+- User story 4: Tia
+- User story 5: Ashlyn
