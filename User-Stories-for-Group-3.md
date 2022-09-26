@@ -30,7 +30,7 @@ As a user, I want to be able to register an account to login to Memehub.
 3. Ensure each field meets its requirement or an error message will be displayed.
 4. Once each field's information is correct, click the signup button to be brought to Memehub's homepage.
  
-# **User Story 2**: Login/Logout User Account
+# **User Story 2**: Login/Logout/Edit User Account
 As a user, I want to be able to login/logout to Memehub once I have created an account.
 
 **Priority**: High
@@ -44,6 +44,7 @@ As a user, I want to be able to login/logout to Memehub once I have created an a
 **Sub Stories**:
 * As a user, I want to provide my username and password, so that I can login to my Memehub account.
 * As a user, I want the option to logout of my account, so that I can keep my account secure.
+* As a user, I want the ability to edit my account, so that I can keep my information up to date.
 
 **Task Breakdown**:
 * We must create a login page that includes text boxes for the username and password.
@@ -51,6 +52,8 @@ As a user, I want to be able to login/logout to Memehub once I have created an a
      * If the username and password combination is correct, the user will be brought to their feed.
      * If the username and password combination is incorrect, the user will be brought back to the login page where an error stating the username doesn't exist or an incorrect password was entered.
 * We must include a logout button for the user to click that will logout of the user's account on their device.
+* We must create a popup that includes text boxes for editing a user's username, password, and email address.
+     * Edit popup must have a Save button for the user to click, when pressed the information provided will be checked to ensure that the information provide is valid and will update the information in the database.
  
 **Acceptance Test For Login**:
 1. Click on the Login to Account button.
@@ -59,6 +62,11 @@ As a user, I want to be able to login/logout to Memehub once I have created an a
 
 **Acceptance Test For Logout**:
 1. Click on the Logout button to be brought to Memehub's home page.
+
+**Acceptance Test For Edit Account**:
+1. Click on the Edit Account button.
+2. Edit account information to your liking.
+3. Once valid information has been entered, click the Save button to be brought to be user's profile.
 
 # **User Story 3**: Send/Accept Friend Request
 As a user, I want to be able to send/accept friend requests from other user accounts.
@@ -102,12 +110,14 @@ As a user, I want to be able to send/accept friend requests from other user acco
 * As a user, I want to be able to edit previous posts, so that I can change/update the post.
 
 **Task Breakdown**:
+* We must create a database to store post information.
 * We must create a Compose button that is displayed on the user's feed.
 * When the Compose button is pressed, it opens a text box where the user can enter text and links.
      * Once the post is created, the Post button must be pressed which will add it to my feed for friends to see.
 * Previous posts must have an Edit button.
 * When the Edit button is pressed, it opens a text box where the previous post is shown and allows the user to edit its contents.
      * Once the post is edited, the Post button must be pressed which will add the edit version back to the user's feed.
+* Once the post button has pressed, the post's information will be added to the database.
 
 **Acceptance Test Composing a Post**:
 1. Click on the Compose button.
