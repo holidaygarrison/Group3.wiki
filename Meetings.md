@@ -61,3 +61,10 @@ Diagram Planning - Identifying Classes:
 Edited the SRS document to reflect changes in design.
 
 Assigned design tasks - before next meeting we will each work on rough sketches for website design.
+
+________________________________________________________________________________________________________
+
+# **Fifth meeting**: 9/26/2022 @ ~4:00 pm - Sprint 2
+
+After class, discussed the open issues for Sprint 2 and closed the ones we had already accomplished.
+
