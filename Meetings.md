@@ -81,6 +81,6 @@ ________________________________________________________________________________
 Set up development environment and started implementation of the website.
 
 Assignments:
-Holiday: PHP and Bootstrap boilerplate
-Tia: profile page
-Maggie & Ashlyn: timeline / post creation
+* Holiday: PHP and Bootstrap boilerplate
+* Tia: profile page
+* Maggie & Ashlyn: timeline / post creation
