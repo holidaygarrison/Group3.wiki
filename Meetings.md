@@ -76,7 +76,7 @@ Completed the register an account sequence diagram together and assigned the fol
 
 ________________________________________________________________________________________________________
 
-#**Sixth meeting**: 9/29/2022 @ 4:30 pm - Sprint 2
+# **Sixth meeting**: 9/29/2022 @ 4:30 pm - Sprint 2
 
 Set up development environment and started implementation of the website.
 
