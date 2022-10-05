@@ -84,3 +84,10 @@ Assignments:
 * Holiday: PHP and Bootstrap boilerplate
 * Tia: profile page
 * Maggie & Ashlyn: timeline / post creation
+
+________________________________________________________________________________________________________
+
+# **Seventh meeting**: 10/05/2022 @ 4:30 pm - Sprint 2
+
+We went through and finished each of the issues for Sprint 2.
+We updated the SRS document and all of the diagrams.
