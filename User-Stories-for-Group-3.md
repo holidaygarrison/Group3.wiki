@@ -147,8 +147,9 @@ As a user, I want to be able to like, comment, and share my friend's posts.
 * As a user, I want to be able to share a friend's post, so that I can post it to my feed.
 
 **Task Breakdown**:
-* Every post must have Like, Comment, and Share buttons.
+* Every post must have Like, Dislike, Comment, and Share buttons.
      * When the like button is pressed, it adds to a counter for totaling likes for the post.
+     * When the dislike button is pressed, it adds to a counter for totaling dislikes for the post.
      * When the comment button is pressed, a text box will be opened for the user to compose a comment.
           * Once the comment is completed, the Post button must be pressed to add that comment to the post.
      * When the share button is pressed, the post will be added to the user's profile and feed.
@@ -156,6 +157,10 @@ As a user, I want to be able to like, comment, and share my friend's posts.
 **Acceptance Test for Like**:
 1. Click on the Like button on a post.
 2. Once the button is pressed, the total like count for the post should increase by one.
+
+**Acceptance Test for Dislike**:
+1. Click on the Dislike button on a post.
+2. Once the button is pressed, the total dislike count for the post should increase by one.
 
 **Acceptance Test for Comment**:
 1. Click on the Comment button on a post.
