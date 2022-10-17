@@ -91,3 +91,9 @@ ________________________________________________________________________________
 
 We went through and finished each of the issues for Sprint 2.
 We updated the SRS document and all of the diagrams.
+
+________________________________________________________________________________________________________
+
+# **Eighth meeting**: 10/10/2022 @ 4:00 pm - Sprint 2
+
+We confirmed completion of sprint 2 goals and issues, and brainstormed plan for sprint 3 completion schedule.
