@@ -94,7 +94,7 @@ As a user, I want to be able to send/accept friend requests from other user acco
 2. Once the other user has accepted the friend request, they should both be able to see and interact with each other's posts.
 
 
-# **User Story 4**: Compose/Edit/Post Status On Timeline
+# **User Story 4**: Compose/Edit/Post/Delete Status On Timeline
 * As a user, I want to be able to compose, edit, and post status to my timeline.
 
 **Priority**: High
@@ -108,16 +108,21 @@ As a user, I want to be able to send/accept friend requests from other user acco
 **Sub Stories**:
 * As a user, I want to be able to create a post on my timeline, so that I can share posts with my friends.
 * As a user, I want to be able to edit previous posts, so that I can change/update the post.
+* As a user, I want to be able to delete previous posts, so that I can remove it from my profile.
 
 **Task Breakdown**:
 * We must create a database to store post information.
 * We must create a Compose button that is displayed on the user's feed.
 * When the Compose button is pressed, it opens a text box where the user can enter text and links.
-     * Once the post is created, the Post button must be pressed which will add it to my feed for friends to see.
+     * Once the post is created, the Post button must be pressed which will add it to my feed for friends to see and the database.
 * Previous posts must have an Edit button.
 * When the Edit button is pressed, it opens a text box where the previous post is shown and allows the user to edit its contents.
      * Once the post is edited, the Post button must be pressed which will add the edit version back to the user's feed.
-* Once the post button has pressed, the post's information will be added to the database.
+* Once the post button has been pressed, the post's information will be added to the database.
+* Previous posts must have a Delete Post button.
+* When the Delete button is pressed, a popup appears and asks the user if they are sure they want to delete the post.
+     * If the user presses 'Yes,' the post is removed from the database and the user's profile.
+     * If the user presses 'No,' the popup is exited and nothing changes.
 
 **Acceptance Test Composing a Post**:
 1. Click on the Compose button.
@@ -130,6 +135,11 @@ As a user, I want to be able to send/accept friend requests from other user acco
 2. Correct the information in the text box.
 3. Once edited, click on the Post button.
 4. After this, the edited version of the post should be shown on your profile and feed.
+
+**Acceptance Test Deleting a Post**:
+1. Click on the Delete button on a previous post.
+2. Click on the 'Yes' button to remove the post from your profile and feed.
+3. After this, the post should not be shown on your profile and feed.
 
 # **User Story 5**: Like/Comment/Share Status Of Friends
 As a user, I want to be able to like, comment, and share my friend's posts.
