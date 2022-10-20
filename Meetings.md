@@ -97,3 +97,12 @@ ________________________________________________________________________________
 # **Eighth meeting**: 10/10/2022 @ 4:00 pm - Sprint 2
 
 We confirmed completion of sprint 2 goals and issues, and brainstormed plan for sprint 3 completion schedule.
+
+________________________________________________________________________________________________________
+
+# **Ninth meeting**: 10/20/2022 @ 5:00 pm - Sprint 3
+
+Maggie and Tia created and did the Test Plan Template. 
+Holiday started on creating the test case functions.
+Ashlyn added color to the website.
+We all went through looked, added, and revised the Test Plan Template to our liking.
