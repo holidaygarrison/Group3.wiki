@@ -106,3 +106,12 @@ Maggie and Tia created and did the Test Plan Template.
 Holiday started on creating the test case functions.
 Ashlyn added color to the website.
 We all went through looked, added, and revised the Test Plan Template to our liking.
+
+________________________________________________________________________________________________________
+
+# **Tenth meeting**: 10/26/2022 @ 5:20 pm - Sprint 3
+
+Tia started development on the login page.
+Ashlyn updated style of site.
+Maggie did quality testing of the site and created issues for bugs discovered.
+Holiday continued developing the core features and fixed glitches.
