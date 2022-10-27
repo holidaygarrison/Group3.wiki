@@ -115,3 +115,7 @@ Tia started development on the login page.
 Ashlyn updated style of site.
 Maggie did quality testing of the site and created issues for bugs discovered.
 Holiday continued developing the core features and fixed glitches.
+
+TODO:
+* Tia to continue work on login page.
+* Maggie to develop create-account page.
