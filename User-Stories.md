@@ -1,5 +1,5 @@
 # **User Story 1**: Register User Account
-As a user, I want to be able to register an account to login to Memehub.
+As a user, I want to be able to register an account to log into Memehub.
 
 **Priority**: High
 
@@ -10,25 +10,24 @@ As a user, I want to be able to register an account to login to Memehub.
 **Story Points**: 5
 
 **Sub Stories**:
-* As a user, I want to provide my name and email address, so that I can create an account on Memehub.
+* As a user, I want to provide my username and password, so that I can create an account on Memehub.
 * As a user, I want my password to be at least 10 characters long with a mixture of letters and numbers and a special character, so that I can have a strong password for my account.
 
 **Task Breakdown**:
 * We must create a database to store users' information.
-* We must create a registration page that includes text boxes for name, email, username, and password.
-     * Email account must be valid.
+* We must create a registration page that includes text boxes for username and password.
      * Usernames must be unique.
      * Passwords must be 10 characters long and must include letters, numbers, and at least one special character.
-* Registration page must have a signup button for the user to click, when pressed the information provided will be checked to ensure it meets the requirements.
+* Registration page must have a submit button for the user to click, when pressed the information provided will be checked to ensure it meets the requirements.
      * If the information is correct, the user will be brought to Memehub's homepage.
-     * If the information is incorrect, the user will be brought back to the registration form and the incorrect information will be highlighted.
+     * If the information is incorrect, the user will be brought back to the registration form and a popup stating an error has occurred.
 * When all the registration information is correct, the user's information will be added to the database.
  
 **Acceptance Test**:
-1. Click on the Register Account button.
-2. Fill out the name, email, username, password, and password confirmation fields.
+1. Click on the Create Account button.
+2. Fill out the username and password fields.
 3. Ensure each field meets its requirement or an error message will be displayed.
-4. Once each field's information is correct, click the signup button to be brought to Memehub's homepage.
+4. Once each field's information is correct, click the submit button to be brought to Memehub's homepage.
  
 # **User Story 2**: Login/Logout/Edit User Account
 As a user, I want to be able to login/logout to Memehub once I have created an account.
@@ -42,16 +41,16 @@ As a user, I want to be able to login/logout to Memehub once I have created an a
 **Story Points**: 4
 
 **Sub Stories**:
-* As a user, I want to provide my username and password, so that I can login to my Memehub account.
-* As a user, I want the option to logout of my account, so that I can keep my account secure.
+* As a user, I want to provide my username and password, so that I can log in to my Memehub account.
+* As a user, I want the option to log out of my account, so that I can keep my account secure.
 * As a user, I want the ability to edit my account, so that I can keep my information up to date.
 
 **Task Breakdown**:
 * We must create a login page that includes text boxes for the username and password.
-     * Login page must have a login button for the user to click, when pressed the information provided will be checked to ensure that the information provided is linked to an existing account.
+     * Login page must have a submit button for the user to click, when pressed the information provided will be checked to ensure the information provided is linked to an existing account.
      * If the username and password combination is correct, the user will be brought to their feed.
      * If the username and password combination is incorrect, the user will be brought back to the login page where an error stating the username doesn't exist or an incorrect password was entered.
-* We must include a logout button for the user to click that will logout of the user's account on their device.
+* We must include a logout button for the user to click that will log out of the user's account on their device.
 * We must create a popup that includes text boxes for editing a user's username, password, and email address.
      * Edit popup must have a Save button for the user to click, when pressed the information provided will be checked to ensure that the information provide is valid and will update the information in the database.
  
@@ -85,8 +84,8 @@ As a user, I want to be able to send/accept friend requests from other user acco
 **Task Breakdown**:
 * We must create an Add Friend button that is displayed on the user's profile page.
 * When the Add Friend button is pressed, a friend request is sent to that user's account to accept or reject.
-     * If the friend request is accepted, the users will be able to like, comment, and share the other's posts.
-     * If the friend request is rejected, the user's post will not show up in their feed.
+     * If the friend request is accepted, the users will be able to like, comment, and share the other's posts and the friend will be added to the user's friends list.
+     * If the friend request is rejected, the user's post will not show up in their feed and the friend will not be added to the user's friends list.
 
  
 **Acceptance Test**:
@@ -108,7 +107,7 @@ As a user, I want to be able to send/accept friend requests from other user acco
 **Sub Stories**:
 * As a user, I want to be able to create a post on my timeline, so that I can share posts with my friends.
 * As a user, I want to be able to edit previous posts, so that I can change/update the post.
-* As a user, I want to be able to delete previous posts, so that I can remove it from my profile.
+* As a user, I want to be able to delete previous posts, so that I can remove them from my profile.
 
 **Task Breakdown**:
 * We must create a database to store post information.
@@ -173,10 +172,10 @@ As a user, I want to be able to like, comment, and share my friend's posts.
 2. Once the button is pressed, the total dislike count for the post should increase by one.
 
 **Acceptance Test for Comment**:
-1. Click on the Comment button on a post.
+1. Click on the comment button on a post.
 2. Compose your comment in the text box.
 3. Once the comment is completed, press the Post button and the comment will be shown under the post.
 
 **Acceptance Test for Sharing**:
-1. Click on the Share button on a post.
+1. Click on the share button on a post.
 2. Once the button is pressed, the post will the added to the user's profile and feed.
