@@ -127,15 +127,16 @@ As a user, I want to be able to send/accept friend requests from other user acco
 4. After this, the post should be shown on your profile and feed.
 
 **Acceptance Test Editing a Post**:
-1. Click on the Edit button on a previous post.
+1. Click on the Edit (3-dot) button on a previous post.
 2. Correct the information in the text box.
-3. Once edited, click on the Post button.
+3. Once edited, click on the Update button.
 4. After this, the edited version of the post should be shown on your profile and feed.
 
 **Acceptance Test Deleting a Post**:
-1. Click on the Delete button on a previous post.
-2. Click on the 'Yes' button to remove the post from your profile and feed.
-3. After this, the post should not be shown on your profile and feed.
+1. Click on the Edit (3-dot) button on a previous post.
+2. Click the Delete button.
+3. Click on the 'Ok' button to remove the post from your profile and feed.
+4. After this, the post should not be shown on your profile and feed.
 
 # **User Story 5**: Like/Comment/Share Status Of Friends
 As a user, I want to be able to like, comment, and share my friend's posts.
