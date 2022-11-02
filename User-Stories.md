@@ -10,14 +10,11 @@ As a user, I want to be able to register an account to log into Memehub.
 **Story Points**: 5
 
 **Sub Stories**:
-* As a user, I want to provide my username and password, so that I can create an account on Memehub.
-* As a user, I want my password to be at least 10 characters long with a mixture of letters and numbers and a special character, so that I can have a strong password for my account.
+* As a user, I want to provide my first name, last name, gender, date of birth, email, username, and password, so that I can create an account on Memehub.
 
 **Task Breakdown**:
 * We must create a database to store users' information.
 * We must create a registration page that includes text boxes for username and password.
-     * Usernames must be unique.
-     * Passwords must be 10 characters long and must include letters, numbers, and at least one special character.
 * Registration page must have a submit button for the user to click, when pressed the information provided will be checked to ensure it meets the requirements.
      * If the information is correct, the user will be brought to Memehub's homepage.
      * If the information is incorrect, the user will be brought back to the registration form and a popup stating an error has occurred.
@@ -25,7 +22,7 @@ As a user, I want to be able to register an account to log into Memehub.
  
 **Acceptance Test**:
 1. Click on the Create Account button.
-2. Fill out the username and password fields.
+2. Fill out all of the required fields.
 3. Ensure each field meets its requirement or an error message will be displayed.
 4. Once each field's information is correct, click the submit button to be brought to Memehub's homepage.
  
@@ -49,9 +46,9 @@ As a user, I want to be able to login/logout to Memehub once I have created an a
 * We must create a login page that includes text boxes for the username and password.
      * Login page must have a submit button for the user to click, when pressed the information provided will be checked to ensure the information provided is linked to an existing account.
      * If the username and password combination is correct, the user will be brought to their feed.
-     * If the username and password combination is incorrect, the user will be brought back to the login page where an error stating the username doesn't exist or an incorrect password was entered.
+     * If the username and password combination is incorrect, the user will be brought back to the login page where an error stating wrong information has been entered.
 * We must include a logout button for the user to click that will log out of the user's account on their device.
-* We must create a popup that includes text boxes for editing a user's username, password, and email address.
+* We must create a popup that includes text boxes for editing a user's username, password, and email address .
      * Edit popup must have a Save button for the user to click, when pressed the information provided will be checked to ensure that the information provide is valid and will update the information in the database.
  
 **Acceptance Test For Login**:
@@ -111,8 +108,8 @@ As a user, I want to be able to send/accept friend requests from other user acco
 
 **Task Breakdown**:
 * We must create a database to store post information.
-* We must create a Compose button that is displayed on the user's feed.
-* When the Compose button is pressed, it opens a text box where the user can enter text and links.
+* We must create a Create Post button that is displayed on the user's feed.
+* When the Create Post button is pressed, it opens a text box where the user can enter text and attach a file.
      * Once the post is created, the Post button must be pressed which will add it to my feed for friends to see and the database.
 * Previous posts must have an Edit button.
 * When the Edit button is pressed, it opens a text box where the previous post is shown and allows the user to edit its contents.
@@ -124,7 +121,7 @@ As a user, I want to be able to send/accept friend requests from other user acco
      * If the user presses 'No,' the popup is exited and nothing changes.
 
 **Acceptance Test Composing a Post**:
-1. Click on the Compose button.
+1. Click on the Create Post button.
 2. Fill out the text box with the content to post.
 3. Once completed with the post, click on the Post button.
 4. After this, the post should be shown on your profile and feed.
