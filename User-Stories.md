@@ -48,7 +48,7 @@ As a user, I want to be able to login/logout to Memehub once I have created an a
      * If the username and password combination is correct, the user will be brought to their feed.
      * If the username and password combination is incorrect, the user will be brought back to the login page where an error stating wrong information has been entered.
 * We must include a logout button for the user to click that will log out of the user's account on their device.
-* We must create a popup that includes text boxes for editing a user's username, password, and email address .
+* We must create a popup that includes text boxes for editing a user's username, password, and email address.
      * Edit popup must have a Save button for the user to click, when pressed the information provided will be checked to ensure that the information provide is valid and will update the information in the database.
  
 **Acceptance Test For Login**:
@@ -57,7 +57,7 @@ As a user, I want to be able to login/logout to Memehub once I have created an a
 3. Once a user's correct login information has been entered, click the login button to be brought to the user's feed.
 
 **Acceptance Test For Logout**:
-1. Click on the Logout button to be brought to Memehub's home page.
+1. Click on the Logout button to be brought to Memehub's login page.
 
 **Acceptance Test For Edit Account**:
 1. Click on the Edit Account button.
