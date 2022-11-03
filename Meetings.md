@@ -119,3 +119,11 @@ Holiday continued developing the core features and fixed glitches.
 TODO:
 * Tia to continue work on login page.
 * Maggie to develop create-account page.
+
+________________________________________________________________________________________________________
+
+# **Eleventh meeting**: 11/2/2022 @ 5:00 pm - Sprint 3
+
+We finished all of the errors and bugs with Sprint 3.
+We finished the Test Plan Template.
+Wrapping up Sprint 3, we finished all of the issues.
