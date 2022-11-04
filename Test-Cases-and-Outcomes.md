@@ -23,9 +23,9 @@
 * Produced Output - ID associated with correctly saved post information
 
 **Test Case 2**: EditPost
-* Inputs - 
-* Expected Output - 
-* Produced Output - 
+* Inputs - Post ID, New Message, New Image
+* Expected Output - True, post information correctly updated in database
+* Produced Output - True, post information correctly updated in database
 
 **Test Case 3**: DeletePost
 * Inputs - Post ID
