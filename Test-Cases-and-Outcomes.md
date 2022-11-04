@@ -35,19 +35,19 @@
 # **Feature 3**: A user should be able to send and accept friend requests from others which will allow them to be friends with others and enable them to interact with them.
 
 **Test Case 1**: InitiateRequest
-* Inputs - 
-* Expected Output - 
-* Produced Output - 
+* Inputs - Sender, Receiver
+* Expected Output - ID associated with the correctly saved information in the database
+* Produced Output - ID associated with the correctly saved information in the database
 
 **Test Case 2**: CheckRequest
-* Inputs - 
-* Expected Output - 
-* Produced Output - 
+* Inputs - Sender, Receiver
+* Expected Output - 1 when Sender has sent Receiver a request, 2 when Receiver has sent Sender a request, 0 when no request has been sent between Sender and Receiver
+* Produced Output - 1 when Sender has sent Receiver a request, 2 when Receiver has sent Sender a request, 0 when no request has been sent between Sender and Receiver
 
 **Test Case 3**: GetRequestsFor
-* Inputs - 
-* Expected Output - 
-* Produced Output - 
+* Inputs - Receiver
+* Expected Output - An array containing the requests sent to receiver
+* Produced Output - An array containing the requests sent to receiver
 
 # **Feature 4**: A user should be able to like, comment, and share the status/timeline post of their friends.
 
