@@ -49,6 +49,11 @@
 * Expected Output - An array containing the requests sent to receiver
 * Produced Output - An array containing the requests sent to receiver
 
+**Test Case 4**: DeleteRequestsFor
+* Inputs - User 1, User 2
+* Expected Output - True
+* Produced Output - True
+
 # **Feature 4**: A user should be able to like, comment, and share the status/timeline post of their friends.
 
 **Test Case 1**: LikePost
