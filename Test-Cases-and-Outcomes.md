@@ -1,26 +1,26 @@
 # **Feature 1**: A user should be able to login into their account be to able to connect with their friends and access their timeline.
 
 **Test Case 1**: CreateAccount
-* Inputs - 
-* Expected Output - 
-* Produced Output - 
+* Inputs - Username, Password, First Name, Last Name, Gender, Birthday, Email
+* Expected Output - The ID corresponding to the saved information in the database
+* Produced Output - The ID corresponding to the saved information in the database
 
 **Test Case 2**: DeleteAccount
-* Inputs - 
-* Expected Output - 
-* Produced Output - 
+* Inputs - Username
+* Expected Output - True
+* Produced Output - True
 
 **Test Case 3**: CheckPWD
-* Inputs - 
-* Expected Output - 
-* Produced Output - 
+* Inputs - Username, Password
+* Expected Output - True
+* Produced Output - True
 
 # **Feature 2**: A user should be able to compose, edit, and post status on his/her timeline.
 
 **Test Case 1**: CreatePost
-* Inputs - 
-* Expected Output - 
-* Produced Output - 
+* Inputs - Username, Message, Image
+* Expected Output - ID associated with correctly saved post information
+* Produced Output - ID associated with correctly saved post information
 
 **Test Case 2**: EditPost
 * Inputs - 
@@ -28,23 +28,23 @@
 * Produced Output - 
 
 **Test Case 3**: DeletePost
-* Inputs - 
-* Expected Output - 
-* Produced Output - 
+* Inputs - Post ID
+* Expected Output - True and information removed from database
+* Produced Output - True and information removed from database
 
 # **Feature 3**: A user should be able to send and accept friend requests from others which will allow them to be friends with others and enable them to interact with them.
 
-**Test Case 1**:
+**Test Case 1**: InitiateRequest
 * Inputs - 
 * Expected Output - 
 * Produced Output - 
 
-**Test Case 2**:
+**Test Case 2**: CheckRequest
 * Inputs - 
 * Expected Output - 
 * Produced Output - 
 
-**Test Case 3**:
+**Test Case 3**: GetRequestsFor
 * Inputs - 
 * Expected Output - 
 * Produced Output - 
@@ -52,16 +52,16 @@
 # **Feature 4**: A user should be able to like, comment, and share the status/timeline post of their friends.
 
 **Test Case 1**: LikePost
-* Inputs - 
-* Expected Output - 
-* Produced Output - 
+* Inputs - Username of Liker, Post ID
+* Expected Output - Username added to likes on post
+* Produced Output - Username added to likes on post
 
 **Test Case 2**: SharePost
-* Inputs - 
-* Expected Output - 
-* Produced Output - 
+* Inputs - Username of sharer, Post ID, New Message
+* Expected Output - New Post ID associated with the correctly saved information of the new post
+* Produced Output - New Post ID associated with the correctly saved information of the new post
 
 **Test Case 3**: MakeComment
-* Inputs - 
-* Expected Output - 
-* Produced Output - 
+* Inputs - Username of Commenter, Post ID, Comment
+* Expected Output - New Comment ID associated with the correctly saved information of the new comment
+* Produced Output - New Comment ID associated with the correctly saved information of the new comment
