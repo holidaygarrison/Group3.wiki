@@ -25,6 +25,8 @@ As a user, I want to be able to register an account to log into Memehub.
 2. Fill out all of the required fields.
 3. Ensure each field meets its requirement or an error message will be displayed.
 4. Once each field's information is correct, click the submit button to be brought to Memehub's homepage.
+
+**Story is finished: steps were executed and no problems were found.**
  
 # **User Story 2**: Login/Logout/Edit User Account
 As a user, I want to be able to login/logout to Memehub once I have created an account.
@@ -64,6 +66,8 @@ As a user, I want to be able to login/logout to Memehub once I have created an a
 2. Edit account information to your liking.
 3. Once valid information has been entered, click the Save button to be brought to be user's profile.
 
+**Story is finished: steps were executed and no problems were found.**
+
 # **User Story 3**: Send/Accept Friend Request
 As a user, I want to be able to send/accept friend requests from other user accounts.
 
@@ -89,6 +93,7 @@ As a user, I want to be able to send/accept friend requests from other user acco
 1. Click on the Add Friend button on a user's profile.
 2. Once the other user has accepted the friend request, they should both be able to see and interact with each other's posts.
 
+**Story is finished: steps were executed and no problems were found.**
 
 # **User Story 4**: Compose/Edit/Post/Delete Status On Timeline
 * As a user, I want to be able to compose, edit, and post status to my timeline.
@@ -138,6 +143,8 @@ As a user, I want to be able to send/accept friend requests from other user acco
 3. Click on the 'Ok' button to remove the post from your profile and feed.
 4. After this, the post should not be shown on your profile and feed.
 
+**Story is finished: steps were executed and no problems were found.**
+
 # **User Story 5**: Like/Comment/Share Status Of Friends
 As a user, I want to be able to like, comment, and share my friend's posts.
 
@@ -177,3 +184,5 @@ As a user, I want to be able to like, comment, and share my friend's posts.
 **Acceptance Test for Sharing**:
 1. Click on the share button on a post.
 2. Once the button is pressed, the post will the added to the user's profile and feed.
+
+**Story is finished: steps were executed and no problems were found.**
